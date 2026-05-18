@@ -1,0 +1,7 @@
+<h1>Inventário Técnico</h1>
+<ul>
+    {% for e in equipamentos %}
+    <li><a href="{% url 'detalhe' e.pk %}">{{ e.nome }}</a> - {{ e.estado }}</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'dashboard' %}">Ver Dashboard</a>
